@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taste & New - Premium Restaurant</title>
+  <link rel="icon" type="image/png" href="pizza.webp">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel ="stylesheet"href ="style.css">
+</head>
+<body>
+    <!-- Burger Welcome Animation -->
+    <div class="burger-welcome" id="burgerWelcome">
+        <div class="burger-container">
+            <div class="burger-bun-top"></div>
+            <div class="burger-lettuce"></div>
+            <div class="burger-patty"></div>
+            <div class="burger-cheese"></div>
+            <div class="burger-bun-bottom"></div>
+            <div class="welcome-text">
+                <h1>Welcome to</h1>
+                <h2>Taste & New</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>Taste & New</h2>
+            </div>
+            <div class="hamburger-menu" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <img src="bg.webp" alt="Hero Background" class="hero-bg">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Taste & New</h1>
+                <p class="hero-subtitle">Experience Culinary Excellence</p>
+                <p class="hero-description">Where every dish tells a story of flavor, passion, and artistry</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Explore Menu</button>
+                    <button class="btn btn-secondary">Reserve Table</button>
+                </div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-element element-1"></div>
+                <div class="floating-element element-2"></div>
+                <div class="floating-element element-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+<!-- Menu Section - Fixed HTML Structure -->
+<section id="menu" class="menu-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Exquisite Menu</h2>
+            <p class="section-subtitle">Crafted with passion, served with love</p>
+        </div>
+        <div class="menu-categories">
+            <div class="category-tabs">
+                <button class="filter-btn active" data-category="appetizers">Appetizers</button>
+                <button class="filter-btn" data-category="mains">Main Course</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="beverages">Beverages</button>
+            </div>
+        </div>
+        <div class="menu-grid">
+            <!-- Appetizers -->
+            <div class="menu-category" id="appetizers">
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="tru.jpeg" alt="Truffle Arancini">
+                    </div>
+                    <div class="card-content">
+                        <h3>Truffle Arancini</h3>
+                        <p>Crispy risotto balls with truffle oil and parmesan</p>
+                        <span class="price">$18</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="bur.jpg" alt="Burrata Caprese">
+                    </div>
+                    <div class="card-content">
+                        <h3>Burrata Caprese</h3>
+                        <p>Fresh burrata with heirloom tomatoes and basil</p>
+                        <span class="price">$22</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="oye.jpeg" alt="Oyster Shooters">
+                    </div>
+                    <div class="card-content">
+                        <h3>Oyster Shooters</h3>
+                        <p>Fresh oysters with cucumber and lime foam</p>
+                        <span class="price">$24</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div class="menu-category hidden" id="mains">
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="grill.webp" alt="Wagyu Ribeye">
+                    </div>
+                    <div class="card-content">
+                        <h3>Wagyu Ribeye</h3>
+                        <p>Premium wagyu steak with roasted vegetables</p>
+                        <span class="price">$85</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="lob.jpeg" alt="Lobster Thermidor">
+                    </div>
+                    <div class="card-content">
+                        <h3>Lobster Thermidor</h3>
+                        <p>Fresh lobster in creamy cognac sauce</p>
+                        <span class="price">$65</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="duck.jpeg" alt="Duck Confit">
+                    </div>
+                    <div class="card-content">
+                        <h3>Duck Confit</h3>
+                        <p>Slow-cooked duck leg with cherry gastrique</p>
+                        <span class="price">$48</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category hidden" id="desserts">
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="choco.jpeg" alt="Chocolate Soufflé">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chocolate Soufflé</h3>
+                        <p>Rich dark chocolate with vanilla ice cream</p>
+                        <span class="price">$16</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="cre.jpeg" alt="Crème Brûlée">
+                    </div>
+                    <div class="card-content">
+                        <h3>Crème Brûlée</h3>
+                        <p>Classic vanilla custard with caramelized sugar</p>
+                        <span class="price">$14</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="tir.jpeg" alt="Tiramisu">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tiramisu</h3>
+                        <p>Traditional Italian dessert with espresso</p>
+                        <span class="price">$12</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div class="menu-category hidden" id="beverages">
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="sig.jpeg" alt="Signature Cocktail">
+                    </div>
+                    <div class="card-content">
+                        <h3>Signature Cocktail</h3>
+                        <p>House special with premium spirits</p>
+                        <span class="price">$18</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="wine.jpeg" alt="Wine Selection">
+                    </div>
+                    <div class="card-content">
+                        <h3>Wine Selection</h3>
+                        <p>Curated wines from premium vineyards</p>
+                        <span class="price">$25</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="coffe.jpeg" alt="Artisan Coffee">
+                    </div>
+                    <div class="card-content">
+                        <h3>Artisan Coffee</h3>
+                        <p>Single origin beans, expertly roasted</p>
+                        <span class="price">$8</span>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    
+                            
+                    
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Special Offers</h2>
+                <p class="section-subtitle">Limited time exclusive deals</p>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">30% OFF</div>
+                    <div class="offer-content">
+                        <h3>Weekend Special</h3>
+                        <p>Enjoy 30% off on all main courses during weekends</p>
+                        <div class="offer-validity">Valid until Dec 31, 2024</div>
+                        <button class="claim-btn">Claim Offer</button>
+                    </div>
+                    <div class="offer-glow"></div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">FREE</div>
+                    <div class="offer-content">
+                        <h3>Birthday Special</h3>
+                        <p>Free dessert on your birthday with main course order</p>
+                        <div class="offer-validity">Valid all year</div>
+                        <button class="claim-btn">Claim Offer</button>
+                    </div>
+                    <div class="offer-glow"></div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">2+1</div>
+                    <div class="offer-content">
+                        <h3>Group Dining</h3>
+                        <p>Order 2 main courses and get 1 appetizer free</p>
+                        <div class="offer-validity">Valid Mon-Thu</div>
+                        <button class="claim-btn">Claim Offer</button>
+                    </div>
+                    <div class="offer-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Gallery</h2>
+                <p class="section-subtitle">Moments of culinary artistry</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image"></div>
+                    <img src ="gallery4.png" alt="signature image">
+                    <div class="gallery-overlay">
+                        <h4>Signature Dishes</h4>
+                        <p>Our chef's masterpieces</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image"></div>
+                    <img src ="dini.webp" alt="dining image">
+
+                    <div class="gallery-overlay">
+                        <h4>Elegant Ambiance</h4>
+                        <p>Perfect dining atmosphere</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image"></div>
+                    <img src="gallery6.png" alt="Placeholder Image">
+
+                    <div class="gallery-overlay">
+                        <h4>Fresh Ingredients</h4>
+                        <p>Premium quality sourcing</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image"></div>
+                    <img src="wine.jpeg" alt="Placeholder Image">
+
+                    <div class="gallery-overlay">
+                        <h4>Wine Collection</h4>
+                        <p>Curated selection</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image"></div>
+                    <img src="chef.jpeg" alt="Placeholder Image">
+
+                    <div class="gallery-overlay">
+                        <h4>Chef's Kitchen</h4>
+                        <p>Where magic happens</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image"></div>
+                    <img src="pri.png" alt="Placeholder Image">
+
+                    <div class="gallery-overlay">
+                        <h4>Private Dining</h4>
+                        <p>Exclusive experiences</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Reserve your table or ask us anything</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>123 Gourmet Street<br>Culinary District, CD 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@tastenew.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Hours</h4>
+                            <p>Mon-Sun: 5:00 PM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date">
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests">
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5+">5+ Guests</option>
+                            </select>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                            <span class="form-line"></span>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Reserve Table</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Taste & New</h3>
+                    <p>Where culinary dreams come alive. Experience the perfect blend of tradition and innovation in every bite.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Dine-in</a></li>
+                        <li><a href="#">Takeaway</a></li>
+                        <li><a href="#">Catering</a></li>
+                        <li><a href="#">Private Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for special offers and updates</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Taste & New. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+<script src="script.js"></script>
+
+</body>
+</html>
